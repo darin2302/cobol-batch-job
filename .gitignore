@@ -1,0 +1,17 @@
+employee
+employee.exe
+
+*.OUT
+data/*.OUT
+
+*.JES
+*.JES2
+
+*.o
+*.c
+*.h
+
+*.tmp
+*.bak
+*~
+
